@@ -1,0 +1,1 @@
+# Server workspace\nMinimal Node HTTP API. Run `npm run dev -w server`; health route: `/health`.\n
