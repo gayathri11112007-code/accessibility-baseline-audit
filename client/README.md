@@ -1,0 +1,1 @@
+# Client workspace\nVite frontend. Run `npm run dev -w client`.\n
